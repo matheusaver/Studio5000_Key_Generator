@@ -1,6 +1,6 @@
 # Key generator for Allen Bradley RSLogix5000 PLC Software
 This project is a key generator for Allen Bradley PLC using the RSLogix5000 software
-The project counts how many times a certain product appears in an Excel spreadsheet, converts and exports this data to a JSON file and a PDF document, separating the products according to the manufacturer.
+The software receives an integer as input and generates a password based on an algorithm. This password is saved in two files, one to be used in Allen Bradley's RSLogix5000 software and the other a log file for verification purposes only.
 
 ## Window preview in Windows 11
 
